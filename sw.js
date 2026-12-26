@@ -1,5 +1,5 @@
 /* Salary PWA Service Worker */
-const CACHE_NAME = 'salary-pwa-v4';
+const CACHE_NAME = 'salary-pwa-v5';
 const BASE_URL = self.registration.scope;
 const CORE_ASSETS = [
   BASE_URL,
