@@ -1,6 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
-  <rect width="192" height="192" rx="44" fill="#405ed7"/>
-  <rect x="28" y="28" width="136" height="136" rx="34" fill="#ffffff"/>
-  <path d="M96 47c-27 0-45 19-45 48s18 50 45 50c10 0 19-3 26-8l13 13 12-12-12-12c4-8 6-18 6-31 0-29-18-48-45-48zm0 19c15 0 25 11 25 29s-10 30-25 30-25-12-25-30 10-29 25-29z" fill="#405ed7"/>
-  <circle cx="145" cy="48" r="10" fill="#f2bd4f"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#278df2"/><stop offset=".48" stop-color="#0757ef"/><stop offset="1" stop-color="#0736c8"/></linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#65b7ff" stop-opacity=".85"/><stop offset="1" stop-color="#1682ff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff36a"/><stop offset=".55" stop-color="#ffc51b"/><stop offset="1" stop-color="#ff9700"/></linearGradient>
+    <linearGradient id="wallet" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8efff"/></linearGradient>
+    <linearGradient id="flap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1477ff"/><stop offset="1" stop-color="#063bcf"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="17"/><feOffset dy="17"/><feComponentTransfer><feFuncA type="linear" slope=".34"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M0 0h270c-9 85-54 123-135 151C73 171 31 201 0 242Z" fill="url(#wave)"/>
+  <path d="M512 315c-39 70-111 98-212 112-86 12-147 42-190 85h402Z" fill="#1682ff" opacity=".34"/>
+  <g filter="url(#shadow)" transform="rotate(-8 256 260)">
+    <circle cx="221" cy="174" r="67" fill="#e99a00"/><circle cx="221" cy="164" r="62" fill="url(#gold)"/><circle cx="338" cy="150" r="69" fill="#e99a00"/><circle cx="338" cy="140" r="63" fill="url(#gold)"/>
+    <rect x="95" y="188" width="332" height="226" rx="47" fill="#0738bd" opacity=".8"/>
+    <rect x="82" y="175" width="340" height="232" rx="48" fill="url(#wallet)"/>
+    <path d="M128 193h250c23 0 42 19 42 42v19H82v-19c0-23 19-42 46-42Z" fill="#fff" opacity=".7"/>
+    <path d="M183 251h70c42 0 64 22 64 57 0 35-22 57-64 57h-26v31h-36v-31h-23c-12 0-19-7-19-18s7-18 19-18h23v-7h-23c-12 0-19-7-19-18s7-18 19-18h23v-17h-8c-12 0-19-7-19-18s7-18 19-18Zm44 37v41h25c18 0 28-7 28-21s-10-20-28-20Z" fill="#0756e8"/>
+    <rect x="324" y="277" width="140" height="91" rx="37" fill="url(#flap)"/>
+    <circle cx="389" cy="322" r="22" fill="#f7faff"/>
+  </g>
 </svg>
