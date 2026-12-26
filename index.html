@@ -94,9 +94,8 @@
             backdrop-filter:blur(16px);
         }
         .brand-mark {
-            width:40px;height:40px;border-radius:14px;display:flex;align-items:center;justify-content:center;
-            background:linear-gradient(145deg,#405ed7,#7485f0);color:#fff;font-size:22px;font-weight:900;
-            letter-spacing:-1px;box-shadow:0 6px 16px rgba(64,94,215,.24);
+            width:44px;height:44px;display:block;object-fit:cover;border-radius:13px;
+            box-shadow:0 5px 14px rgba(20,86,220,.2);flex:none;
         }
         .glass-card {
             background:var(--q-surface)!important;
@@ -187,7 +186,7 @@
     <!-- Top Header Bar -->
     <header class="sticky top-0 z-40 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 px-4 py-3 flex items-center justify-between">
         <div class="flex items-center space-x-3">
-            <div class="brand-mark" aria-label="Зарплата">Q</div>
+            <img class="brand-mark" src="./icons/icon-192.svg" alt="Зарплата" width="44" height="44">
             <div>
                 <h1 class="text-base font-bold leading-tight">Учёт Зарплаты</h1>
                 <p id="headerRateBadge" class="text-xs text-emerald-400 font-medium">Ставка: 350 ₽/ч</p>
